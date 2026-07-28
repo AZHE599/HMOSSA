@@ -1,0 +1,13 @@
+dataset,projection,size_2D,size_3D
+D-4-50,2D_Makespan_Cost,60,101
+D-4-50,2D_Makespan_Sec,64,101
+D-4-50,2D_Cost_Sec,2,101
+D-4-100,2D_Makespan_Cost,42,94
+D-4-100,2D_Makespan_Sec,44,94
+D-4-100,2D_Cost_Sec,6,94
+D-8-50,2D_Makespan_Cost,68,134
+D-8-50,2D_Makespan_Sec,20,134
+D-8-50,2D_Cost_Sec,5,134
+D-8-100,2D_Makespan_Cost,58,130
+D-8-100,2D_Makespan_Sec,29,130
+D-8-100,2D_Cost_Sec,25,130

@@ -1,0 +1,59 @@
+======================================================================
+WILCOXON SIGNED-RANK TESTS (R3.2)  | ** p<0.01, * p<0.05, ns otherwise
+======================================================================
+
+[Main] HMOSSA vs baselines on HV (higher better)
+dataset        vs MSSA     vs MPSO    vs MOEAD     vs COSA
+D-4-50       **(0.006)   **(0.006)   **(0.006)   **(0.006)
+D-4-100      **(0.006)   **(0.006)   **(0.006)   **(0.006)
+D-8-50       **(0.006)   **(0.006)   **(0.006)   **(0.006)
+D-8-100      **(0.006)   **(0.006)   **(0.006)   **(0.006)
+
+[Main] HMOSSA vs baselines on Sec (lower better)
+dataset        vs MSSA     vs MPSO    vs MOEAD     vs COSA
+D-4-50       **(0.006)   **(0.006)    *(0.011)   **(0.006)
+D-4-100      ns(0.067)   **(0.006)   **(0.006)   **(0.006)
+D-8-50       **(0.006)   **(0.006)   **(0.006)   **(0.006)
+D-8-100      **(0.006)   **(0.006)   **(0.006)   **(0.006)
+
+[Ablation] Full vs each variant on HV
+dataset           w/o HEFT       w/o Chaos     w/o AdaptPD     w/o Firefly
+D-4-50           ns(1.000)       ns(0.919)       ns(0.359)       **(0.006)
+D-4-100          ns(0.359)       ns(0.221)       ns(1.000)       **(0.006)
+D-8-50           ns(0.541)       ns(0.359)       ns(0.359)       **(0.006)
+D-8-100          ns(0.154)       ns(0.083)       ns(0.610)       **(0.006)
+
+[Ablation] Full vs each variant on Makespan
+dataset           w/o HEFT       w/o Chaos     w/o AdaptPD     w/o Firefly
+D-4-50           ns(0.126)       ns(0.760)       ns(0.476)       ns(0.053)
+D-4-100          ns(0.126)       ns(0.154)       ns(0.760)        *(0.032)
+D-8-50           ns(0.083)       ns(0.053)       ns(0.083)       **(0.006)
+D-8-100           *(0.014)       ns(0.541)       ns(0.262)       ns(0.476)
+
+[Ablation] Full vs each variant on Sec
+dataset           w/o HEFT       w/o Chaos     w/o AdaptPD     w/o Firefly
+D-4-50            *(0.025)       ns(0.541)       ns(0.683)       **(0.006)
+D-4-100           *(0.011)       ns(0.221)       ns(0.610)       **(0.006)
+D-8-50            *(0.011)       ns(0.610)       ns(0.415)       **(0.008)
+D-8-100           *(0.025)       ns(0.083)       ns(0.760)       **(0.006)
+
+[Ablation] Full vs each variant on GD
+dataset           w/o HEFT       w/o Chaos     w/o AdaptPD     w/o Firefly
+D-4-50           ns(0.185)       ns(0.308)       ns(0.262)       **(0.006)
+D-4-100          ns(0.359)       ns(0.919)       ns(0.610)       **(0.006)
+D-8-50           ns(0.610)       ns(0.476)       ns(0.262)       **(0.006)
+D-8-100          ns(1.000)        *(0.032)       ns(0.103)       **(0.006)
+
+[Ablation] Full vs each variant on IGD
+dataset           w/o HEFT       w/o Chaos     w/o AdaptPD     w/o Firefly
+D-4-50           ns(0.541)       ns(0.838)       ns(0.760)       **(0.006)
+D-4-100          ns(0.262)       ns(0.103)       ns(0.126)       **(0.006)
+D-8-50           ns(0.683)       ns(0.262)       ns(0.476)       **(0.006)
+D-8-100          ns(0.610)       ns(0.262)       ns(0.154)       **(0.006)
+
+[Ablation] Full vs each variant on Spacing
+dataset           w/o HEFT       w/o Chaos     w/o AdaptPD     w/o Firefly
+D-4-50           ns(0.126)       ns(0.683)       ns(0.053)       ns(0.083)
+D-4-100          ns(0.476)       ns(0.415)       ns(0.683)       ns(0.541)
+D-8-50           ns(0.541)       ns(0.308)       ns(0.541)       ns(0.154)
+D-8-100          ns(0.610)       ns(0.221)       ns(0.838)       ns(0.103)

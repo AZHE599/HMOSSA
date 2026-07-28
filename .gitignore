@@ -1,0 +1,19 @@
+# Exclude generated images (can be regenerated from CSVs)
+*.png
+*.jpg
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
